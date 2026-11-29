@@ -1,0 +1,33 @@
+{
+  "name": "civicvoice",
+  "version": "1.0.0",
+  "description": "CivicVoice — Speak. Report. Resolve. Voice-first civic grievance reporting and tracking powered by Wispr Flow.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd client && npm run build",
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "test": "node server/test-api.js"
+  },
+  "keywords": [
+    "civic-tech",
+    "wispr-flow",
+    "voice-first",
+    "smart-city",
+    "tamil-nadu",
+    "complaint-tracking"
+  ],
+  "author": "CivicVoice Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "sql.js": "^1.17.0",
+    "uuid": "^14.0.3"
+  }
+}
